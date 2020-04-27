@@ -7,7 +7,7 @@ Trinidad and Tobago. Each attraction will provide details such as opening and cl
       Keturah Phillips – 816007849
       Samantha Blanc – 816007464
 # Goals
-     Goals of the project are to apply knowledge learned in INFO 3602 to our chosen domain, travel. 
+Goals of the project are to apply knowledge learned in INFO 3602 to our chosen domain, travel. 
 # Content Structure
 ## sitemap
 After the user lands on the home page, menus and widgets can be used to take them to other pages. It is important for visitors to know, TriniTraveller is an online exploration website. The website is geared towards boosting the tourism sector in Trinidad and Tobago, by allowing local and foreign visitors the ability to sightsee and partake in our culture. Potential customers can book tours from our website at affordable prices.
