@@ -17,7 +17,7 @@ The project focused on the following goals:
 
 These goals were achieved using the following methods:
 * Custom post types in the form of blogpost and user comments
-* The creation of two users, Event Planner and Secretary. 
+* The creation of two users, editor and contributor. 
 * Use of the live search for tour listings.	
 * Allowing for user comments to be made on blog posts.
 * Wordpress website hosted using the free hosting resources available on 000webhost.com.
