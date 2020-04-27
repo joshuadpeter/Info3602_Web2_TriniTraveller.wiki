@@ -1,13 +1,27 @@
 # Overview
-The chosen domain is travel and the website will be focused on exploring Trinidad and Tobago. Users will be able to 
-read interesting facts and view popular attractions, making it easy to plan and organize their vacation when visiting 
-Trinidad and Tobago. Each attraction will provide details such as opening and closing times, price, location, booking information, and any other details that would be useful. Attractions such as tours will also have the option to book online, such as a turtle watching tour where users will be able to book the tour online and schedule shuttle services to visit Trinidad and Tobago’s turtle attractions.
+The chosen domain is travel and the website is focused on exploring Trinidad and Tobago. Users will be able to read interesting facts and view popular attractions, making it easy to plan and organize their vacation when visiting Trinidad and Tobago. Each attraction provides details such as price, location, and any other details that are useful. Attractions such as tours also have the option to book online.
+
 # Team Group 7
       Joshua Peter – 816117607
       Keturah Phillips – 816007849
       Samantha Blanc – 816007464
+
 # Goals
-Goals of the project are to apply knowledge learned in INFO 3602 to our chosen domain, travel. 
+The goal of the project was to apply knowledge learnt in the course Info3602-Web2 to a chosen website theme, in this case, travel. 
+The project focused on the following goals:
+* Use of at least two custom post types with custom fields and relationships 
+* User roles and permissions specified for at least two different types of users 
+* Live, working search across the content on the site 
+* Allows user generated content 
+* Hosted online and deployed on a server 
+
+These goals were achieved using the following methods:
+* Custom post types in the form of blogpost and user comments
+* The creation of two users, Event Planner and Secretary. 
+* Use of the live search for tour listings.	
+* Allowing for user comments to be made on blog posts.
+* Wordpress website hosted using the free hosting resources available on 000webhost.com.
+
 # Content Structure
 ## sitemap
 After the user lands on the home page, menus and widgets can be used to take them to other pages. It is important for visitors to know, TriniTraveller is an online exploration website. The website is geared towards boosting the tourism sector in Trinidad and Tobago, by allowing local and foreign visitors the ability to sightsee and partake in our culture. Potential customers can book tours from our website at affordable prices.
