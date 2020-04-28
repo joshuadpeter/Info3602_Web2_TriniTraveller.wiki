@@ -1,5 +1,7 @@
 # Overview
-The chosen domain is travel and the website is focused on exploring Trinidad and Tobago. Users will be able to read interesting facts and view popular attractions, making it easy to plan and organize their vacation when visiting Trinidad and Tobago. Each attraction provides details such as price, location, and any other details that are useful. Attractions such as tours also have the option to book online.
+The chosen domain is travel and the website is focused on exploring Trinidad and Tobago. Users will be able to read interesting facts and view popular attractions, making it easy to plan and organize their vacation when visiting Trinidad and Tobago. Each attraction provides details such as price, location, and any other details that are useful. Attractions such as tours also have the option to book online. 
+
+Link to Website: [https://trinitraveller.000webhostapp.com/](https://trinitraveller.000webhostapp.com/) 
 
 # Team: 
       Group 7
@@ -45,6 +47,7 @@ TriniTraveller has a taxonomy of tours and experiences. Our blogs remain uncateg
 ## Wireframe Diagram of Home Page
 [[WireFrame2.jpg|WireFrame]]
 # Design
+The design of this project was based the Wordpress theme: http://www.acmethemes.com/demo/?theme=travel-way&ref=38. This theme was chosen as it contained the necessary components for the base of a travel website. The layouts provided were clean and well presented with adequate spacing and grid systems for quick viewing, suitable for our target audience. Bright colours and striking pictures used in the design to grab users attention.  The animations used in the design were added using widgets provided by the theme and original Wordpress widgets.
 # Functionality
 The following are the functionality available on the TriniTraveller website:
 * Two user roles with the role of editor and contributor. A user with an editor role is capable of publishing and managing all posts while a user with a contributor role is capable of writing and managing their own posts but have no publishing capabilities. The two users were created on the WordPress dashboard, by filling out the add new user form available on the user section.
