@@ -3,9 +3,9 @@ The chosen domain is travel and the website is focused on exploring Trinidad and
 
 # Team: 
       Group 7
-      * Joshua Peter – 816117607
-      * Keturah Phillips – 816007849
-      * Samantha Blanc – 816007464
+           - Joshua Peter – 816117607
+           - Keturah Phillips – 816007849
+           - Samantha Blanc – 816007464
 
 # Goals
 The goal of the project was to apply knowledge learned in the course Info3602-Web2 to a chosen website theme, in this case, travel. 
