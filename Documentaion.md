@@ -24,8 +24,8 @@ These goals were achieved using the following methods:
 * Wordpress website hosted using the free hosting resources available on 000webhost.com.
 
 # Content Structure
-## sitemap
-![Site Map](https://raw.githubusercontent.com/PhillipsKeturah/INFO3602/master/Sitemap.png?token=ALWL33PJZECT47R2Y3WMC7K6U54SK)
+## Sitemap
+![SiteMap](https://raw.githubusercontent.com/PhillipsKeturah/INFO3602/master/Sitemap.png?token=ALWL33LC5PGYOYRHVSMPQ5S6U56BC)
 
 After the user lands on the home page, menus and widgets can be used to take them to other pages. It is important for visitors to know, TriniTraveller is an online exploration website. The website is geared towards boosting the tourism sector in Trinidad and Tobago, by allowing local and foreign visitors the ability to sightsee and partake in our culture. Potential customers can book tours from our website at affordable prices.
 ## Content Types
