@@ -24,6 +24,7 @@ These goals were achieved using the following methods:
 
 # Content Structure
 ## sitemap
+[[SiteMap.jpg|SiteMap]]
 After the user lands on the home page, menus and widgets can be used to take them to other pages. It is important for visitors to know, TriniTraveller is an online exploration website. The website is geared towards boosting the tourism sector in Trinidad and Tobago, by allowing local and foreign visitors the ability to sightsee and partake in our culture. Potential customers can book tours from our website at affordable prices.
 ## Content Types
 1. Pages:
@@ -40,7 +41,7 @@ TriniTraveller has a taxonomy of tours and experiences. Our blogs remain uncateg
 * The Home page provides a plethora of information while being concise. The header and footer bar display the company’s contact information and menu options. The gallery section is shown first to give users a sense of the tours co-ordinated by TriniTravellers. Next, the team working at TriniTravellers is presented for visitors to know the website has reputable creators and developers. Lastly, a snippet of blog post by previous users who booked tours on the website is shown. This is done so users can hear unbiased feedback from clients on the tours provided.
 * Blogs, Tours and Contact pages have a predefined layout utilizing SiteOrigin and Gutentor page builders (plugins). Widgets are applied for formatting sidebars and columns. An excerpt of the related menu is shown on these pages which leads to more detailed pages, to follow the ‘3-click rule’. All information is further listed in chronological order.
 ## Wireframe Diagram of Home Page
-
+[[WireFrame.jpg|WireFrame]]
 # Design
 # Functionality
 The following are the functionality available on the TriniTraveller website:
