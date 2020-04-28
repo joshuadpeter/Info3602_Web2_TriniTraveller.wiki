@@ -47,8 +47,13 @@ TriniTraveller has a taxonomy of tours and experiences. Our blogs remain uncateg
 * Blogs, Tours and Contact pages have a predefined layout utilizing SiteOrigin and Gutentor page builders (plugins). Widgets are applied for formatting sidebars and columns. An excerpt of the related menu is shown on these pages which leads to more detailed pages, to follow the ‘3-click rule’. All information is further listed in chronological order.
 ## Wireframe Diagram of Home Page
 [[WireFrame2.jpg|WireFrame]]
+
 # Design
-The design of this project was based the Wordpress theme: http://www.acmethemes.com/demo/?theme=travel-way&ref=38. This theme was chosen as it contained the necessary components for the base of a travel website. The layouts provided were clean and well presented with adequate spacing and grid systems for quick viewing, suitable for our target audience. Bright colours and striking pictures used in the design to grab users attention.  The animations used in the design were added using widgets provided by the theme and original Wordpress widgets.
+The design of this project was based the Wordpress theme: http://www.acmethemes.com/demo/?theme=travel-way&ref=38. This theme was chosen as it contained the necessary components for the base of a travel website. The layouts provided were clean and well presented with adequate spacing and grid systems for quick viewing, suitable for our target audience. 
+
+Bright colours and striking pictures used in the design to grab users attention. The animations used in the design were added using widgets provided by the theme and original Wordpress widgets.
+
+
 # Functionality
 The following are the functionality available on the TriniTraveller website:
 * Two user roles with the role of editor and contributor. A user with an editor role is capable of publishing and managing all posts while a user with a contributor role is capable of writing and managing their own posts but have no publishing capabilities. The two users were created on the WordPress dashboard, by filling out the add new user form available on the user section.
