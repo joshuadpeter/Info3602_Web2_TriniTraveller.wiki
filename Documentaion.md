@@ -10,7 +10,8 @@ Link to Website: [https://trinitraveller.000webhostapp.com/](https://trinitravel
            - Samantha Blanc – 816007464
 
 # Goals
-The goal of the project was to apply knowledge learned in the course Info3602-Web2 to a chosen website theme, in this case, travel. 
+The goal of the project was to apply knowledge learned in the course Info3602-Web2 to a chosen website theme, in this case, travel.
+
 The project focused on the following goals:
 * Use of at least two custom post types with custom fields and relationships 
 * User roles and permissions specified for at least two different types of users 
