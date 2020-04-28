@@ -1,10 +1,11 @@
 # Overview
 The chosen domain is travel and the website is focused on exploring Trinidad and Tobago. Users will be able to read interesting facts and view popular attractions, making it easy to plan and organize their vacation when visiting Trinidad and Tobago. Each attraction provides details such as price, location, and any other details that are useful. Attractions such as tours also have the option to book online.
 
-# Team Group 7
-      Joshua Peter – 816117607
-      Keturah Phillips – 816007849
-      Samantha Blanc – 816007464
+# Team: 
+      Group 7
+      * Joshua Peter – 816117607
+      * Keturah Phillips – 816007849
+      * Samantha Blanc – 816007464
 
 # Goals
 The goal of the project was to apply knowledge learned in the course Info3602-Web2 to a chosen website theme, in this case, travel. 
